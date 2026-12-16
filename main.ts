@@ -155,11 +155,15 @@ for (let i = 0; i < rows.length; i++) {
       lines[i + 1] = pieces.join('');
     }
   } else {
-    // Dense row: place cells into a reused array, join, then clear
-    // exactly the slots this row touched.
-    for (let t = 0; t < row.length; t += 2) cells[position[row[t]]] = row[t + 1];
+    // Dense row: rewrite column indexes to header positions in place,
+    // place cells into a reused array, join, then clear exactly the
+    // slots this row touched (positions already in hand, no re-lookup).
+    for (let t = 0; t < row.length; t += 2) {
+      row[t] = position[row[t]];
+      cells[row[t]] = row[t + 1];
+    }
     lines[i + 1] = cells.join(',');
-    for (let t = 0; t < row.length; t += 2) cells[position[row[t]]] = '';
+    for (let t = 0; t < row.length; t += 2) cells[row[t]] = '';
   }
 }
 
