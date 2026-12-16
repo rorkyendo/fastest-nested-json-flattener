@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/rorkyendo/fastest-nested-json-flattener/reward.svg)](https://make.fun/c/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
 
 Entry for the make.fun bounty
-[Fastest Nested JSON Flattener to Dotted CSV](https://make.fun/c/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce):
+[Fastest Nested JSON Flattener to Dotted CSV](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+([competition page](https://make.fun/c/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)):
 flatten a JSON array of objects into one CSV table whose columns are the
 dotted paths of every leaf field, sorted in JavaScript's default string
 order, byte-exact (LF line ends, quoting only where a field holds a
